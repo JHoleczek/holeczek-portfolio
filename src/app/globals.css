@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 12.2%; /* #1f1f1f */
+    --foreground: 0 0% 100%; /* white */
+
+    --card: 0 0% 15%; /* Slightly lighter than background for cards */
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 10%; /* Darker for popovers */
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 122 69% 70%; /* #83E286 accent */
+    --primary-foreground: 0 0% 10%; /* Dark text for contrast on primary */
+
+    --secondary: 0 0% 20%; /* Slightly lighter gray */
+    --secondary-foreground: 0 0% 90%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 60%; /* Lighter gray for muted text */
+
+    --accent: 122 69% 65%; /* Slightly darker accent for hover states */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84.2% 60.2%; /* Default destructive */
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 25%; /* Borders slightly lighter than background */
+    --input: 0 0% 25%;
+    --ring: 122 69% 75%; /* Ring color based on accent */
+    
+    --radius: 0.5rem;
+
+    --chart-1: 122 69% 70%;
+    --chart-2: 122 59% 60%;
+    --chart-3: 122 49% 50%;
+    --chart-4: 122 39% 40%;
+    --chart-5: 122 29% 30%;
+  }
+
+  .dark {
+    --background: 0 0% 12.2%; /* #1f1f1f */
+    --foreground: 0 0% 100%; /* white */
+
+    --card: 0 0% 15%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 122 69% 70%; /* #83E286 accent */
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 90%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 122 69% 65%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 25%;
+    --input: 0 0% 25%;
+    --ring: 122 69% 75%;
+
+    --chart-1: 122 69% 70%;
+    --chart-2: 122 59% 60%;
+    --chart-3: 122 49% 50%;
+    --chart-4: 122 39% 40%;
+    --chart-5: 122 29% 30%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-alexandra), sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-duration: 2000ms;
+  }
+  .svg-hover {
+    transition: all 0.2s ease-in-out;
+  }
+
+  .svg-hover:hover {
+    filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(86deg) brightness(118%) contrast(119%);
+  }
+
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.2) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    animation: shimmer 3s infinite;
+    transform: translateX(-100%);
+  }
+
+  @keyframes shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+}

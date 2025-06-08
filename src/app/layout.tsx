@@ -4,6 +4,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { Navbar } from '@/components/layout/Navbar';
 import { GridOverlay } from '@/components/layout/GridOverlay';
+import { LoadingAnimation } from '@/components/ui/LoadingAnimation';
 
 const alexandra = Montserrat({
   subsets: ['latin'],
@@ -19,6 +20,8 @@ export default function RootLayout({
   return (
     <html lang="pl">
       <body className={`${alexandra.variable} font-sans antialiased bg-background relative`}>
+        <LoadingAnimation />
+        
         {/* Background Grid */}
         <div 
           className="fixed inset-0 w-full h-full pointer-events-none"

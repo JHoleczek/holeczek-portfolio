@@ -748,6 +748,14 @@ html {
   top: 50%;
 }
 
+.bottom-8 {
+  bottom: 2rem;
+}
+
+.left-1\/2 {
+  left: 50%;
+}
+
 .z-10 {
   z-index: 10;
 }
@@ -984,6 +992,14 @@ html {
   height: 100svh;
 }
 
+.h-3 {
+  height: .75rem;
+}
+
+.h-1 {
+  height: .25rem;
+}
+
 .max-h-96 {
   max-height: 24rem;
 }
@@ -1092,6 +1108,10 @@ html {
   width: 100%;
 }
 
+.w-20 {
+  width: 5rem;
+}
+
 .min-w-0 {
   min-width: 0;
 }
@@ -1122,6 +1142,14 @@ html {
 
 .max-w-md {
   max-width: 28rem;
+}
+
+.max-w-2xl {
+  max-width: 42rem;
+}
+
+.max-w-xl {
+  max-width: 36rem;
 }
 
 .flex-1 {
@@ -1487,6 +1515,14 @@ html {
   border-color: #0000;
 }
 
+.border-foreground\/40 {
+  border-color: hsl(var(--foreground) / .4);
+}
+
+.border-accent {
+  border-color: hsl(var(--accent));
+}
+
 .border-l-transparent {
   border-left-color: #0000;
 }
@@ -1577,6 +1613,62 @@ html {
 
 .bg-transparent {
   background-color: #0000;
+}
+
+.bg-foreground\/40 {
+  background-color: hsl(var(--foreground) / .4);
+}
+
+.bg-accent\/10 {
+  background-color: hsl(var(--accent) / .1);
+}
+
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.from-accent {
+  --tw-gradient-from: hsl(var(--accent)) var(--tw-gradient-from-position);
+  --tw-gradient-to: hsl(var(--accent) / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-accent\/20 {
+  --tw-gradient-from: hsl(var(--accent) / .2) var(--tw-gradient-from-position);
+  --tw-gradient-to: hsl(var(--accent) / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-background {
+  --tw-gradient-from: hsl(var(--background)) var(--tw-gradient-from-position);
+  --tw-gradient-to: hsl(var(--background) / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.via-background {
+  --tw-gradient-to: hsl(var(--background) / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), hsl(var(--background)) var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
+.via-transparent {
+  --tw-gradient-to: #0000 var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
+.to-accent\/5 {
+  --tw-gradient-to: hsl(var(--accent) / .05) var(--tw-gradient-to-position);
+}
+
+.to-accent\/70 {
+  --tw-gradient-to: hsl(var(--accent) / .7) var(--tw-gradient-to-position);
+}
+
+.to-transparent {
+  --tw-gradient-to: transparent var(--tw-gradient-to-position);
 }
 
 .fill-current {
@@ -1797,6 +1889,11 @@ html {
   line-height: 1rem;
 }
 
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
 .font-bold {
   font-weight: 700;
 }
@@ -1910,6 +2007,14 @@ html {
 
 .text-white\/90 {
   color: #ffffffe6;
+}
+
+.text-foreground\/60 {
+  color: hsl(var(--foreground) / .6);
+}
+
+.text-accent {
+  color: hsl(var(--accent));
 }
 
 .underline-offset-4 {
@@ -2437,8 +2542,20 @@ html {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.group:hover .group-hover\:border-foreground\/60 {
+  border-color: hsl(var(--foreground) / .6);
+}
+
 .group:hover .group-hover\:bg-black\/60 {
   background-color: #0009;
+}
+
+.group:hover .group-hover\:bg-foreground\/60 {
+  background-color: hsl(var(--foreground) / .6);
+}
+
+.group:hover .group-hover\:text-foreground\/80 {
+  color: hsl(var(--foreground) / .8);
 }
 
 .group\/menu-item:hover .group-hover\/menu-item\:opacity-100 {
@@ -3144,6 +3261,11 @@ html {
   .lg\:text-xl {
     font-size: 1.25rem;
     line-height: 1.75rem;
+  }
+
+  .lg\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
   }
 }
 

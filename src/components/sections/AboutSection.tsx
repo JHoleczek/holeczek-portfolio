@@ -31,8 +31,8 @@ export function AboutSection() {
               <Image 
                 src="https://picsum.photos/seed/profile/400/400" 
                 alt="Zdjęcie profilowe" 
-                layout="fill" 
-                objectFit="cover"
+                fill
+                style={{ objectFit: 'cover' }}
                 data-ai-hint="profile portrait"
               />
             </div>

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { Montserrat } from 'next/font/google';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { NavProvider } from '@/context/NavContext';
 import { Navbar } from '@/components/layout/Navbar';
+import { GridOverlay } from '@/components/layout/GridOverlay';
 
 const alexandra = Montserrat({
   subsets: ['latin'],
@@ -32,11 +32,10 @@ export default function RootLayout({
           }}
         />
         
-        <NavProvider>
-          <Navbar />
-          {children}
-          <Toaster />
-        </NavProvider>
+        <Navbar />
+        {children}
+        <Toaster />
+        <GridOverlay />
       </body>
     </html>
   );

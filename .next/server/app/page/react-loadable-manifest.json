@@ -1,9 +1,1 @@
-{
-  "[project]/node_modules/lottie-react/build/index.umd.js [app-client] (ecmascript, next/dynamic entry)": {
-    "id": "[project]/node_modules/lottie-react/build/index.umd.js [app-client] (ecmascript, next/dynamic entry)",
-    "files": [
-      "static/chunks/node_modules_6e6550f5._.js",
-      "static/chunks/node_modules_lottie-react_build_index_umd_8a546f76.js"
-    ]
-  }
-}
+{}
